@@ -1,6 +1,6 @@
 Welcome to the electronics wiki!
 
-# System Design / Abstraction Levels
+# System Design / Architecture
 
 ![System Design](https://docs.google.com/drawings/d/e/2PACX-1vSgdonZY8t2Oa1E1O6hVnCo-D_QoDGcoeT-ORo_s88WD5YovA6mM-YLwm3kJlhSm-8oNvywzw4EMPnH/pub?w=1745&h=1048)
 
